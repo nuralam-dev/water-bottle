@@ -1,0 +1,16 @@
+.card{
+    border: 2px solid slategray;
+    border-radius: 20px;
+    padding: 10px;
+    
+}
+.img{
+    width: 250px;
+    
+}
+.cointainer{
+    text-align:center;
+}
+.center{
+    text-align: center;
+}
